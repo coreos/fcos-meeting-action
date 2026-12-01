@@ -57,9 +57,10 @@ At least 5 people must vote, or 51% of the WG membership, whichever is less. Vot
     - [ ] `!startmeeting fedora_coreos_meeting`
     - [ ] `!topic roll call`
 
-2. Switch to channel [#coreos:fedoraproject.org](https://matrix.to/#/#coreos:fedoraproject.org) on matrix
+2. Post the following meeting notification in the CoreOS and Bootable Image Unification channels on matrix
 
-    - [ ] Copy the following notification and post it
+    - [ ] [#coreos:fedoraproject.org](https://matrix.to/#/#coreos:fedoraproject.org)
+    - [ ] [#bootc:fedoraproject.org](https://matrix.to/#/#bootc:fedoraproject.org)
 
         ```text
 
